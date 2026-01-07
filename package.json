@@ -1,0 +1,19 @@
+{
+  "name": "ai-referral",
+  "version": "1.0.0",
+  "description": "Detecta si un enlace fue referido desde Microsoft Copilot u otras IA mediante parámetros UTM.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "keywords": [
+    "copilot",
+    "ai",
+    "utm",
+    "referral",
+    "detector",
+    "npm"
+  ],
+  "author": "Samuel",
+  "license": "MIT"
+}
